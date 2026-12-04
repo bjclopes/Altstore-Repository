@@ -19,10 +19,10 @@
       "versions": [
         {
           "version": "21.47.6",
-          "date": "2026-12-01",
-          "localizedDescription": "YouTube 21.47.6 + YouMod v2.1.0 (pre-release 0a04e56)\n\n- Fix build error i guess\n- up\n- up\n- up\n- Update and fix things\n- Up\n- Update YM icon\n- Delete Icon.png\n- Update README.md\n- Fix and add new things",
-          "downloadURL": "https://github.com/bjclopes/Altstore-Repository/releases/download/v2.1.0-pre-0a04e56/YouMod_2.1.0-pre-0a04e56_21.47.6.ipa",
-          "size": 158343002,
+          "date": "2026-12-04",
+          "localizedDescription": "YouTube 21.47.6 + YouMod v2.1.0 (pre-release 27b6e1c)\n\n- Spawn pills at the same height\n- Handle duplicate and cancelled downloads, fix toast spacing\n- Add play queue without Premium\n- Fix ad context hook on 21.4X\n- fix broken hooks\n- Fix build error i guess\n- up\n- up\n- up\n- Update and fix things",
+          "downloadURL": "https://github.com/bjclopes/Altstore-Repository/releases/download/v2.1.0-pre-27b6e1c/YouMod_2.1.0-pre-27b6e1c_21.47.6.ipa",
+          "size": 158362137,
           "minOSVersion": "14.0"
         },
         {
