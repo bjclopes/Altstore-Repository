@@ -20,9 +20,9 @@
         {
           "version": "21.49.5",
           "date": "2026-12-08",
-          "localizedDescription": "YouTube 21.49.5 + YouMod v2.1.0 (pre-release 94548c3)\n\n- new human made logo\n- Up\n- Add new features\n- Update liquid glass hooks\n- Add ads selectors\n- Um\n- Up\n- Improve things\n- Cleanup\n- Improve liquid glass",
-          "downloadURL": "https://github.com/bjclopes/Altstore-Repository/releases/download/v2.1.0-pre-94548c3/YouMod_2.1.0-pre-94548c3_21.49.5.ipa",
-          "size": 159844627,
+          "localizedDescription": "YouTube 21.49.5 + YouMod v2.1.0 (pre-release fc6220b)\n\n- cleanup\n- Fix bugs\n- Fix dead hooks\n- Support for AiSList\n- Fix Shorts crashes\n- new human made logo\n- Up\n- Add new features\n- Update liquid glass hooks\n- Add ads selectors",
+          "downloadURL": "https://github.com/bjclopes/Altstore-Repository/releases/download/v2.1.0-pre-fc6220b/YouMod_2.1.0-pre-fc6220b_21.49.5.ipa",
+          "size": 159868627,
           "minOSVersion": "14.0"
         },
         {
