@@ -19,10 +19,10 @@
       "versions": [
         {
           "version": "21.49.5",
-          "date": "2026-12-07",
-          "localizedDescription": "YouTube 21.49.5 + YouMod v2.1.0 (pre-release 127f2b2)\n\n- Update liquid glass hooks\n- Add ads selectors\n- Um\n- Up\n- Improve things\n- Cleanup\n- Improve liquid glass\n- Update things\n- Spawn pills at the same height\n- Handle duplicate and cancelled downloads, fix toast spacing",
-          "downloadURL": "https://github.com/bjclopes/Altstore-Repository/releases/download/v2.1.0-pre-127f2b2/YouMod_2.1.0-pre-127f2b2_21.49.5.ipa",
-          "size": 159843907,
+          "date": "2026-12-08",
+          "localizedDescription": "YouTube 21.49.5 + YouMod v2.1.0 (pre-release 94548c3)\n\n- new human made logo\n- Up\n- Add new features\n- Update liquid glass hooks\n- Add ads selectors\n- Um\n- Up\n- Improve things\n- Cleanup\n- Improve liquid glass",
+          "downloadURL": "https://github.com/bjclopes/Altstore-Repository/releases/download/v2.1.0-pre-94548c3/YouMod_2.1.0-pre-94548c3_21.49.5.ipa",
+          "size": 159844627,
           "minOSVersion": "14.0"
         },
         {
