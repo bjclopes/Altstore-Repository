@@ -19,10 +19,10 @@
       "versions": [
         {
           "version": "21.49.5",
-          "date": "2026-12-13",
-          "localizedDescription": "YouTube 21.49.5 + YouMod v0.0.0-dev (pre-release 21bae5e)\n\n- Set placeholder version\n- Change version numbering system and rewrite IPA builder\n- Rework play queue\n- Fix shity yt update\n- new feature?\n- Add new features and fix bugs\n- Change tab bar styles, add AiSList support, fix bugs caused in newer versions, redo HDR blocking\n- Update ipa.yml\n- Fix liquid glass\n- Actually fix #242",
-          "downloadURL": "https://github.com/bjclopes/Altstore-Repository/releases/download/v0.0.0-dev-pre-21bae5e/YouMod_0.0.0-dev-pre-21bae5e_21.49.5.ipa",
-          "size": 159886404,
+          "date": "2026-12-14",
+          "localizedDescription": "YouTube 21.49.5 + YouMod v0.0.0-dev (pre-release 7dd6a54)\n\n- Fix subbar not hiding\n- Fix removing action buttons on iPad\n- Set placeholder version\n- Change version numbering system and rewrite IPA builder\n- Rework play queue\n- Fix shity yt update\n- new feature?\n- Add new features and fix bugs\n- Change tab bar styles, add AiSList support, fix bugs caused in newer versions, redo HDR blocking\n- Update ipa.yml",
+          "downloadURL": "https://github.com/bjclopes/Altstore-Repository/releases/download/v0.0.0-dev-pre-7dd6a54/YouMod_0.0.0-dev-pre-7dd6a54_21.49.5.ipa",
+          "size": 159886375,
           "minOSVersion": "14.0"
         },
         {
