@@ -25,8 +25,8 @@ https://raw.githubusercontent.com/bjclopes/Altstore-Repository/main/apps.json
 | Description | Info |
 |---|---|
 | **YouTube version** | 21.49.5 |
-| **YouMod version** | 0.0.0-dev (pre-release 5300ffe) |
-| **Last built** | December 15, 2026 |
+| **YouMod version** | 2.1 (pre-release 6536567) |
+| **Last built** | December 16, 2026 |
 | **Min iOS** | 14.0 |
 
 ---
