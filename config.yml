@@ -7,6 +7,6 @@
 
 youtube_ipa_url: "https://decrypt.whoeevee.com/packages/raph1kij/com.google.ios.youtube-21.49.5.ipa"
 youtube_version: "21.49.5"
-youmod_version: "0.0.0-dev"
+youmod_version: "2.1"
 youmod_branch: "pre-release"
-youmod_commit: "1e10ba5dcfad8bfc3eab2fb6d9659728f7259b50"
+youmod_commit: "33e7ed6f559f852d77d41adbca3a727a2a6236e4"
